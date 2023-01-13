@@ -1,7 +1,7 @@
 1. Create a GameObject and add:
-    * RailwayManager
-    * RailwayMeshManager (if you want to generate a visible mesh)
-    * RailwayNetworkBehaviour (if you want to have an object go around the track)
+    * `RailwayManager`
+    * `RailwayMeshManager` (if you want to generate a visible mesh)
+    * `RailwayNetworkBehaviour` (if you want to have an object go around the track)
 
 2. Create a new curve by clicking "Create New Curve"
 
@@ -20,6 +20,6 @@
     Tips:
     * to set the roll of a point, select it and change the Z-axis in the inspector
     * use the constraints to lock the axis of a point will moving it
-    * if a control point is on the wrong side, select it and change "flipped"
+    * if a control point is on the wrong side, select it and change `flipped`
 
-### Tracks save whenever the RailwayManager is closed!!!
+### Tracks save whenever the `RailwayManager` is closed!!!

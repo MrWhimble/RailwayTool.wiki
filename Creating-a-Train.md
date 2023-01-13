@@ -1,7 +1,8 @@
 1. Create a GameObject for each point of contact with the track and add:
-    * Bogie<br><br>
-This will follow the track.<br>
-If the object you want to follow the track only has one point of contact with the track (such as a minecart), still add this script
+    * Bogie
+
+    This will follow the track.<br>
+    If the object you want to follow the track only has one point of contact with the track (such as a minecart), still add this script
 
 2. Assign "networkBehaviour" in the Bogie script
 
